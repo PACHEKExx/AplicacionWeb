@@ -1,0 +1,62 @@
+{
+  "categorias": [
+    "Todos",
+    "3D",
+    "Personalizados",
+    "Demon Slayer",
+    "Llaveros",
+    "One Piece",
+    "Autos",
+    "Barcos"
+
+  ],
+
+  "diseños": [
+    {
+  "nombre": "Going Merry + Cuadro",
+  "precio": "20.00",
+  "categorias": ["One Piece", "3D"],
+  "descripcion": "Barco Going Merry en 3D junto a un cuadro de Luffy estilo silueta.",
+  "imagen": "./img/1.jpeg"
+},
+    {
+      "nombre": "Esferas Navideñas",
+      "precio": "1.50",
+      "categorias": ["Personalizados"],
+       "descripcion": "Esferas Navideñas personalizadas con nombre",
+      "imagen": "./img/2.jpeg"
+    },
+    {
+      "nombre": "Cuadro Personalizado",
+      "precio": "00.00",
+      "categorias": ["Personalizados"],
+      "descripcion": "Cuadro personalizado de Snoopy",
+      "imagen": "./img/3.jpeg"
+    },
+    {
+      "nombre": "Jeep",
+      "precio": "00.00",
+      "categorias": ["Autos", "3D"],
+      "imagen": "./img/Carro.jpg"
+    },
+    {
+      "nombre": "Velero Clipper",
+      "precio": "00.00",
+      "categorias": ["Barcos", "3D"],
+      "imagen": "./img/clipper.jpg"
+    },
+    {
+      "nombre": "Cuadro One Piece",
+      "precio": "00.00",
+      "categorias": ["One Piece"],
+      "imagen": "./img/cuadro4.png"
+    },
+    {
+      "nombre": "Tren",
+      "precio": "00.00",
+      "categorias": [ "3D"],
+      "imagen": "./img/train2.jpg"
+    }
+
+  ]
+}

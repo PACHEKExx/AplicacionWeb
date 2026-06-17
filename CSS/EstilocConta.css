@@ -1,0 +1,49 @@
+/* CONTACTO — Diseño en columnas */
+.contacto-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+/* Columna izquierda */
+.contacto-info {
+  flex: 1;
+}
+
+.contacto-imagen {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.contacto-imagen img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 12px;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.15);
+}
+
+/* Enlaces del contacto */
+.contacto-lista a {
+  color: #B30000;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.contacto-lista a:hover {
+  color: #8A0000;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .contacto-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contacto-imagen img {
+    max-width: 300px;
+  }
+}

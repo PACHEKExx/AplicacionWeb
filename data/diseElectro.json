@@ -1,0 +1,26 @@
+{
+  "categorias": [
+    "Todos",
+    "Arduino",
+    "ESP32",
+    "Sensores",
+    "Personalizados"
+  ],
+
+  "diseños": [
+    {
+      "nombre": "Display 7 segmentos",
+      "precio": "12.00",
+      "categorias": ["Arduino", "Personalizados"],
+      "descripcion": "Control de display de 7 segmentos usando Arduino.",
+      "imagen": "./img/electro/display7.png"
+    },
+    {
+      "nombre": "Robot seguidor de línea",
+      "precio": "35.00",
+      "categorias": ["Arduino", "Sensores"],
+      "descripcion": "Robot autónomo seguidor de línea basado en sensores IR.",
+      "imagen": "./img/electro/seguidor.png"
+    }
+  ]
+}

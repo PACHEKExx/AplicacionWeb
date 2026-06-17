@@ -1,0 +1,26 @@
+{
+  "categorias": [
+    "Todos",
+    "Barcos",
+    "Figuras",
+    "Modelos",
+    "Personalizados"
+  ],
+
+  "diseños": [
+    {
+      "nombre": "Barco Going Merry 3D",
+      "precio": "25.00",
+      "categorias": ["Barcos", "Modelos"],
+      "descripcion": "Barco en 3D construido en MDF, listo para ensamblar.",
+      "imagen": "./img/3d/goingmerry.png"
+    },
+    {
+      "nombre": "Figura 3D Naruto",
+      "precio": "18.00",
+      "categorias": ["Figuras", "Personalizados"],
+      "descripcion": "Figura de Naruto en estilo modular 3D.",
+      "imagen": "./img/3d/naruto3d.png"
+    }
+  ]
+}
